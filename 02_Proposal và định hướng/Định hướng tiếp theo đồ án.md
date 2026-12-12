@@ -1,5 +1,7 @@
 # Định hướng tiếp theo của đồ án
 
+> **Tài liệu lịch sử — 12/12/2026:** các quyết định và số lượng app/tool trong bản này là đề xuất của hướng Cua trajectory-to-tool trước đây. Xem [định hướng cập nhật theo khảo sát hệ thống](<04_Định hướng cập nhật từ khảo sát hệ thống.md>) và các tài liệu 05–06 trước khi lập kế hoạch mới.
+
 ## AI kiểm thử GUI bằng Business MCP Tool sinh từ Cua trajectory
 
 ## 1. Mục tiêu của tài liệu

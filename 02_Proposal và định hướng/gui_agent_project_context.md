@@ -1,5 +1,7 @@
 # Context Đồ án – AI tự động kiểm thử ứng dụng GUI
 
+> **Tài liệu lịch sử — cập nhật trạng thái 12/12/2026:** các mục “đã chốt” bên dưới thuộc giai đoạn trajectory-to-tool. Định hướng hiện hành được tổng hợp tại [04 — Định hướng cập nhật](<04_Định hướng cập nhật từ khảo sát hệ thống.md>). Khảo sát mới mở rộng bảy ngách; chưa ghi nhận quyết định chọn đề tài cuối cùng. Giữ nội dung này để tham chiếu phương án cũ, không dùng như scope triển khai hiện tại.
+
 > Tài liệu này tổng hợp context đã chốt trong cuộc trao đổi: ý tưởng/proposal project, kiến trúc hệ thống, cấu trúc proposal/báo cáo, phân công nhóm, phạm vi thực nghiệm và cấu trúc khảo sát thị trường/công nghệ đã thực hiện.
 >
 > **Nhóm:** Tú, Toàn, Tường, Anh, Hòa.

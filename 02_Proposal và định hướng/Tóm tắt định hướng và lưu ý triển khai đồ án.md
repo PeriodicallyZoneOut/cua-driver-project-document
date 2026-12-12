@@ -1,5 +1,7 @@
 # Tóm tắt định hướng và lưu ý triển khai đồ án
 
+> **Tài liệu lịch sử — 12/12/2026:** “Định hướng đã chốt” bên dưới mô tả giai đoạn cũ. Hiện nhóm có khảo sát bảy ngách và danh sách ứng viên, chưa có quyết định cuối cùng trong nguồn. Đọc [04 — Định hướng cập nhật](<04_Định hướng cập nhật từ khảo sát hệ thống.md>), [05 — Kiến trúc ứng viên](<05_Kiến trúc và MVP ứng viên ưu tiên.md>) và [06 — Kế hoạch kiểm chứng](<06_Kế hoạch kiểm chứng và chuyển tiếp yêu cầu.md>) để theo dõi hướng mới.
+
 ## 1. Định hướng đã chốt
 
 Xây dựng hệ thống **sinh bán tự động Business MCP Tool từ trajectory ghi qua Cua**, có người review, để agent tái sử dụng trong kiểm thử GUI. Đánh giá liệu lớp tool nghiệp vụ có giảm chi phí và thời gian thực thi so với agent gọi trực tiếp Cua primitives, trong khi vẫn bảo đảm kiểm tra đúng kết quả.
